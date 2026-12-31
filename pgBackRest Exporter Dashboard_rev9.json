@@ -7512,7 +7512,7 @@
           "id": "joinByField",
           "options": {
             "byField": "instance",
-            "mode": "outer"
+            "mode": "outerTabular"
           }
         },
         {

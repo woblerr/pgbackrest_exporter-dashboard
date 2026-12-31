@@ -3767,9 +3767,9 @@
               "stanza": 0
             },
             "renameByName": {
-              "Value #A": "Annotations in last incr",
-              "Value #B": "Annotations in last full",
-              "Value #C": "Annotations in last diff",
+              "Value #A": "Annotations in last full",
+              "Value #B": "Annotations in last diff",
+              "Value #C": "Annotations in last incr",
               "Value #D": "Since last incr",
               "stanza": "Stanza"
             }

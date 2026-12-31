@@ -1131,7 +1131,7 @@
         "type": "prometheus",
         "uid": "${datasource}"
       },
-      "description": "Current repository status and backup progress for selected stanzas and repos.\n\nRepository backup progress is available with pgBackRest >= v2.59.0. For older versions and repositories without an active backup, the panel displays no active operation.",
+      "description": "Current repository status and backup progress for selected stanzas and repos.\n\nRepository backup progress is available with pgBackRest >= v2.59.0. The panel displays progress unavailable when no backup is active or when pgBackRest is older than v2.59.0.",
       "fieldConfig": {
         "defaults": {
           "color": {
@@ -1288,7 +1288,7 @@
                     "options": {
                       "NaN": {
                         "index": 0,
-                        "text": "no active operation"
+                        "text": "progress unavailable"
                       }
                     },
                     "type": "value"

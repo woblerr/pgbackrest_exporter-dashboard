@@ -4075,9 +4075,9 @@
               "stanza": 0
             },
             "renameByName": {
-              "Value #A": "DBs in last incr",
-              "Value #B": "DBs in last full",
-              "Value #C": "DBs in last diff",
+              "Value #A": "DBs in last full",
+              "Value #B": "DBs in last diff",
+              "Value #C": "DBs in last incr",
               "Value #D": "Since last incr",
               "stanza": "Stanza"
             }

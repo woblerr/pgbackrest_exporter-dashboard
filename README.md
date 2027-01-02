@@ -10,6 +10,12 @@ To get this dashboard from **github.com**: [pgBackRest Exporter Dashboard](https
 ![image 2](https://grafana.com/api/dashboards/17709/images/15042/image)
 ![image 3](https://grafana.com/api/dashboards/17709/images/15043/image)
 
+The dashboard assumes that each stanza name identifies a single backup set
+within the selected Prometheus data source. If multiple exporters report
+different backup sets under the same stanza name, the dashboard may combine
+their metrics. Adjust the filters and grouping labels to distinguish these
+backup sets in your environment.
+
 ## Compatibility with pgBackRest exporter versions
 
 Depending on the version of the pgbackrest_exporter, it is recommended to use different versions of the dashboard.
